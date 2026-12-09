@@ -31,6 +31,10 @@ namespace Recurly.Resources
         [JsonProperty("currency")]
         public string Currency { get; set; }
 
+        /// <value>The end of the current discount period for a draw_down application mode coupon with a time-limited duration. Null when the coupon does not use the draw_down application mode with a time-limited duration.</value>
+        [JsonProperty("discount_period_ends_at")]
+        public DateTime? DiscountPeriodEndsAt { get; set; }
+
         /// <value>The amount that was discounted upon the application of the coupon, formatted with the currency.</value>
         [JsonProperty("discounted")]
         public decimal? Discounted { get; set; }
@@ -42,6 +46,10 @@ namespace Recurly.Resources
         /// <value>Will always be `coupon`.</value>
         [JsonProperty("object")]
         public string Object { get; set; }
+
+        /// <value>The remaining discount budget of a draw_down application mode coupon, formatted with the currency. Null when the coupon does not use the draw_down application mode or its budget resets each billing period.</value>
+        [JsonProperty("remaining_discount")]
+        public decimal? RemainingDiscount { get; set; }
 
 
         [JsonProperty("remaining_duration")]
