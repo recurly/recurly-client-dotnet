@@ -1,5 +1,16 @@
 # Changelog
 
+## [7.6.0](https://github.com/recurly/recurly-client-dotnet/tree/7.6.0) (2026-12-09)
+
+[Full Changelog](https://github.com/recurly/recurly-client-dotnet/compare/7.5.0...7.6.0)
+
+
+**Merged Pull Requests**
+
+- Generated Latest Changes for v2021-02-25 [#921](https://github.com/recurly/recurly-client-dotnet/pull/921) ([recurly-integrations](https://github.com/recurly-integrations))
+
+
+
 ## [7.5.0](https://github.com/recurly/recurly-client-dotnet/tree/7.5.0) (2026-10-30)
 
 [Full Changelog](https://github.com/recurly/recurly-client-dotnet/compare/7.4.0...7.5.0)
