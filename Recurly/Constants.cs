@@ -665,6 +665,18 @@ namespace Recurly
 
         };
 
+        public enum DiscountApplicationMode
+        {
+            Undefined = 0,
+
+            [EnumMember(Value = "full_amount")]
+            FullAmount,
+
+            [EnumMember(Value = "draw_down")]
+            DrawDown,
+
+        };
+
         public enum AddOnSource
         {
             Undefined = 0,

@@ -31,7 +31,13 @@ namespace Recurly.Resources
         [JsonProperty("first_name")]
         public string FirstName { get; set; }
 
-        /// <value>An identifier for a specific payment gateway.</value>
+        /// <value>
+        /// Required unless `number` is supplied — a full PAN is not constrained to a
+        /// specific gateway, so `gateway_code` is optional in that case. Depending on
+        /// dunning campaign configuration, `gateway_code` may be required even when
+        /// `number` is supplied, since the recovery transaction is attributed to a
+        /// specific gateway.
+        /// </value>
         [JsonProperty("gateway_code")]
         public string GatewayCode { get; set; }
 
@@ -43,8 +49,12 @@ namespace Recurly.Resources
         [JsonProperty("last_name")]
         public string LastName { get; set; }
 
+        /// <value>Required when `number` is supplied.</value>
+        [JsonProperty("month")]
+        public string Month { get; set; }
+
         /// <value>
-        /// Network transaction ID from the previous customer-in-session subscription signup or billing info storage.
+        /// Network transaction ID from the previous customer-in-session subscription signup or billing info storage. Required when `number` is supplied.
         /// 
         /// - 10-15 alphanumeric characters for Mastercard
         /// - 14-15 alphanumeric for Visa
@@ -54,11 +64,22 @@ namespace Recurly.Resources
         [JsonProperty("network_transaction_id")]
         public string NetworkTransactionId { get; set; }
 
-        /// <value>Array of Payment Gateway References, each a reference to a third-party gateway object of varying types.</value>
+        /// <value>
+        /// Full card number (PAN). Spaces and dashes are accepted. When supplied,
+        /// `month`, `year` and `network_transaction_id` are required, and
+        /// `payment_method` is not accepted.
+        /// </value>
+        [JsonProperty("number")]
+        public string Number { get; set; }
+
+        /// <value>
+        /// Array of Payment Gateway References, each a reference to a third-party
+        /// gateway object of varying types. Cannot be combined with `number`.
+        /// </value>
         [JsonProperty("payment_gateway_references")]
         public List<PaymentGatewayReferences> PaymentGatewayReferences { get; set; }
 
-        /// <value>Merchant-supplied fallback payment method metadata. Recurly's own gateway-token lookup is authoritative and will override any of these fields it can determine itself; these fields are only used to fill gaps when that lookup is unavailable.</value>
+        /// <value>Merchant-supplied fallback payment method metadata. Recurly's own gateway-token lookup is authoritative and will override any of these fields it can determine itself; these fields are only used to fill gaps when that lookup is unavailable. Not accepted when `number` is supplied.</value>
         [JsonProperty("payment_method")]
         public RecoveryPaymentMethodCreate PaymentMethod { get; set; }
 
@@ -69,6 +90,10 @@ namespace Recurly.Resources
         /// <value>Transactions from previous collection attempts for this payment method. Optional, unless this billing_info is the primary payment method and the account's dunning campaign skips Recurly's own retry attempts entirely -- in that case at least one entry is required.</value>
         [JsonProperty("transactions")]
         public List<RecoveryTransactionCreate> Transactions { get; set; }
+
+        /// <value>Required when `number` is supplied.</value>
+        [JsonProperty("year")]
+        public string Year { get; set; }
 
     }
 }

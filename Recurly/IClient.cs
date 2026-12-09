@@ -3515,7 +3515,7 @@ namespace Recurly
         /// <summary>
         /// Fetch a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/get_dunning_campaign">get_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <returns>
         /// Settings for a dunning campaign.
         /// </returns>
@@ -3525,7 +3525,7 @@ namespace Recurly
         /// <summary>
         /// Fetch a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/get_dunning_campaign">get_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <returns>
         /// Settings for a dunning campaign.
         /// </returns>
@@ -3535,7 +3535,7 @@ namespace Recurly
         /// <summary>
         /// Update a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/update_dunning_campaign">update_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <param name="body">The body of the request.</param>
         /// <returns>
         /// The updated dunning campaign.
@@ -3546,7 +3546,7 @@ namespace Recurly
         /// <summary>
         /// Update a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/update_dunning_campaign">update_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <param name="body">The body of the request.</param>
         /// <returns>
         /// The updated dunning campaign.
@@ -3557,7 +3557,7 @@ namespace Recurly
         /// <summary>
         /// Deactivate a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/deactivate_dunning_campaign">deactivate_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <returns>
         /// The deactivated dunning campaign.
         /// </returns>
@@ -3567,7 +3567,7 @@ namespace Recurly
         /// <summary>
         /// Deactivate a dunning campaign <see href="https://developers.recurly.com/api/v2021-02-25#operation/deactivate_dunning_campaign">deactivate_dunning_campaign api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <returns>
         /// The deactivated dunning campaign.
         /// </returns>
@@ -3586,7 +3586,7 @@ namespace Recurly
         /// <summary>
         /// Assign a dunning campaign to multiple plans <see href="https://developers.recurly.com/api/v2021-02-25#operation/put_dunning_campaign_bulk_update">put_dunning_campaign_bulk_update api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <param name="body">The body of the request.</param>
         /// <returns>
         /// A list of updated plans.
@@ -3597,7 +3597,7 @@ namespace Recurly
         /// <summary>
         /// Assign a dunning campaign to multiple plans <see href="https://developers.recurly.com/api/v2021-02-25#operation/put_dunning_campaign_bulk_update">put_dunning_campaign_bulk_update api documentation</see>
         /// </summary>
-        /// <param name="dunningCampaignId">Dunning Campaign ID, e.g. `e28zov4fw0v2`.</param>
+        /// <param name="dunningCampaignId">Dunning Campaign ID or code. For ID no prefix is used e.g. `e28zov4fw0v2`. For code use prefix `code-`, e.g. `code-bob`.</param>
         /// <param name="body">The body of the request.</param>
         /// <returns>
         /// A list of updated plans.

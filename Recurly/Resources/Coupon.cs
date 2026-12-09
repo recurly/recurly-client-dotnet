@@ -50,6 +50,15 @@ namespace Recurly.Resources
         [JsonProperty("discount")]
         public CouponDiscount Discount { get; set; }
 
+        /// <value>How the discount applies over the life of a redemption.</value>
+        [JsonProperty("discount_application_mode")]
+        [JsonConverter(typeof(RecurlyStringEnumConverter))]
+        public Constants.DiscountApplicationMode? DiscountApplicationMode { get; set; }
+
+        /// <value>Number of discount periods for draw-down application mode with a time-limited duration. Required when discount_application_mode is draw_down and the duration is temporal. Minimum 1, maximum 9999.</value>
+        [JsonProperty("discount_periods")]
+        public int? DiscountPeriods { get; set; }
+
         /// <value>
         /// - "single_use" coupons applies to the first invoice only.
         /// - "temporal" coupons will apply to invoices for the duration determined by the `temporal_unit` and `temporal_amount` attributes.
