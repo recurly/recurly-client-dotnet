@@ -1,5 +1,13 @@
 # Changelog
 
+## [7.8.0](https://github.com/recurly/recurly-client-dotnet/tree/7.8.0) (2026-12-10)
+
+[Full Changelog](https://github.com/recurly/recurly-client-dotnet/compare/7.7.0...7.8.0)
+
+
+
+
+
 ## [7.7.0](https://github.com/recurly/recurly-client-dotnet/tree/7.7.0) (2026-12-10)
 
 [Full Changelog](https://github.com/recurly/recurly-client-dotnet/compare/7.6.0...7.7.0)
