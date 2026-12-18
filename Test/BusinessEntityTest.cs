@@ -14,7 +14,7 @@ namespace Recurly.Test
             var uuid = "sh9k0b4b80dg";
             var businessEntity = BusinessEntities.Get(uuid);
             businessEntity.Code.Should().Be("default");
-            businessEntity.Name.Should().Be("client-lib-test");
+            businessEntity.Name.Should().Be(SettingsFixture.TestSettings.Subdomain);
             businessEntity.InvoiceDisplayAddress.Country.Should().Be("US");
             businessEntity.TaxAddress.Country.Should().Be("US");
             businessEntity.GetInvoices().Should().BeOfType<InvoiceList>();

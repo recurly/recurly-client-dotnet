@@ -5,7 +5,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     name: Dotnet ${{ matrix.dotnet }} tests
     strategy:
       matrix:
@@ -18,9 +18,13 @@ jobs:
           dotnet-version: ${{ matrix.dotnet }}
       - run: ./scripts/build Release
       - run: ./scripts/test /p:Configuration=Release
+    env:
+      RECURLY_API_KEY: ${{ secrets.RECURLY_API_KEY }}
+      RECURLY_PRIVATE_KEY: ${{ secrets.RECURLY_PRIVATE_KEY }}
+      RECURLY_SUBDOMAIN: ${{ secrets.RECURLY_SUBDOMAIN }}
   buildall:
     if: ${{ always() }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     name: Build (matrix)
     needs: build
     steps:

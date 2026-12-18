@@ -1,5 +1,5 @@
-﻿using FluentAssertions;
-using Recurly.Configuration;
+﻿using System;
+using FluentAssertions;
 using Xunit;
 
 namespace Recurly.Test
@@ -7,12 +7,10 @@ namespace Recurly.Test
     public class SystemTest
     {
         [RecurlyFact(TestEnvironment.Type.Integration)]
-        public void Config_file_is_present_and_correct()
+        public void Environment_variables_are_present_and_correct()
         {
-            Section.Current.ApiKey.Should().NotBeNullOrEmpty();
-            Section.Current.PrivateKey.Should().NotBeNullOrEmpty();
-            Section.Current.Subdomain.Should().NotBeNullOrEmpty();
-            Section.Current.PageSize.Should().NotBe(default(int));
+            Environment.GetEnvironmentVariable(SettingsFixture.ApiKeyEnvVar).Should().NotBeNullOrEmpty();
+            Environment.GetEnvironmentVariable(SettingsFixture.SubdomainEnvVar).Should().NotBeNullOrEmpty();
         }
     }
 }
