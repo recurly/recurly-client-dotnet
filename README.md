@@ -170,6 +170,16 @@ Example:
   ./scripts/test -c SettingsTest -r
 ```
 
+Integration tests run against a live Recurly site. Set the following environment variables before running the test suite:
+
+```
+RECURLY_API_KEY      # API key for the test site
+RECURLY_SUBDOMAIN    # Subdomain of the test site
+RECURLY_PRIVATE_KEY  # Optional. The private key is unused by the client.
+```
+
+The GitHub Actions workflow sets these variables from repository secrets.
+
 ## Support
 
 Looking for help? Please contact [support@recurly.com](mailto:support@recurly.com) or visit
